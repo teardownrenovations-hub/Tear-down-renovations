@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TearDown Renovation | Remodeling Done Right in Columbus, Ohio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header id="top">
+    <div class="container">
+      <img src="images/logo.jpeg" alt="TearDown Renovation Logo" class="logo">
+      <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#whyus">Why Choose Us</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <section id="home" class="hero">
+    <div class="overlay">
+      <div class="hero-content">
+        <h1>Remodeling Done Right in Columbus, Ohio</h1>
+        <p>Transform your home with confidence.</p>
+        <a href="#contact" class="cta">Schedule a Free Consultation</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="content">
+    <h2>About TearDown Renovation</h2>
+    <p class="summary">
+      At TearDown Renovation, we specialize in kitchen remodeling, bathroom upgrades, and complete home renovations throughout the Columbus, Ohio area. Whether you’re updating a single room or reimagining your entire house, our expert team delivers craftsmanship, reliability, and lasting value.
+    </p>
+  </section>
+
+  <section id="services" class="content alt">
+    <h2>Our Services</h2>
+    <div class="service-grid">
+      <div class="service-card">
+        <h3>Kitchen Remodeling</h3>
+        <p>Bring new life to the heart of your home. We design and build modern, functional kitchens tailored to your style and budget.</p>
+      </div>
+      <div class="service-card">
+        <h3>Bathroom Remodeling</h3>
+        <p>From luxurious spa-like retreats to simple, clean updates — we handle every detail from tile to fixtures.</p>
+      </div>
+      <div class="service-card">
+        <h3>Whole-Home Renovations</h3>
+        <p>Looking for a full transformation? Our team coordinates every aspect of large-scale remodeling, from layout redesign to final finishes.</p>
+      </div>
+      <div class="service-card">
+        <h3>Basement Finishing & Additions</h3>
+        <p>Expand your living space with expertly finished basements and thoughtfully designed new additions.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="whyus" class="content">
+    <h2>Why Choose TearDown Renovation</h2>
+    <div class="whyus-grid">
+      <div class="whyus-item">🏡 Locally owned & operated in Columbus, OH</div>
+      <div class="whyus-item">🛠️ Licensed, insured, and trusted by homeowners</div>
+      <div class="whyus-item">🕒 Clear communication and on-time delivery</div>
+      <div class="whyus-item">🎨 Custom designs that fit your lifestyle</div>
+      <div class="whyus-item">💬 Free, no-obligation estimates</div>
+    </div>
+    <p class="promise">We believe your home should reflect your story. From the first consultation to the final walkthrough, TearDown Renovation ensures every detail is handled with care, transparency, and craftsmanship that lasts.</p>
+  </section>
+
+  <section id="contact" class="content contact-section alt">
+    <h2>Contact Us</h2>
+    <p>📍 Serving Columbus, Ohio & surrounding areas</p>
+    <p>📞 Phone: <strong>567-370-9182</strong></p>
+    <p>📧 Email: <strong>TearDownRenovations@gmail.com</strong></p>
+
+    <form action="https://formspree.io/f/maykkgwp" method="POST" class="contact-form">
+      <input type="text" name="name" placeholder="Your Name" required>
+      <input type="email" name="_replyto" placeholder="Your Email" required>
+      <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <footer>
+    <a href="#top" class="back-to-top">↑ Back to Top</a>
+    <p>© 2025 TearDown Renovation. All rights reserved.</p>
+  </footer>
+
+  <script>
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function(e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({
+          behavior: 'smooth'
+        });
+      });
+    });
+  </script>
+</body>
+</html>
